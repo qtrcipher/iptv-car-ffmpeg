@@ -1,0 +1,8 @@
+{
+  "avcodec.xcframework/ios-arm64-simulator/libavcodec.a": "c0f6cb9fbc7f827811356c0ab26e847f461f044d564cda4929dc5163896e57b9",
+  "avcodec.xcframework/ios-arm64/libavcodec.a": "c2529042e441ad1c22bccefcb41c2a4b9c1f9dd021063724342eba0be414c237",
+  "avformat.xcframework/ios-arm64-simulator/libavformat.a": "fef6d8d3481d65c00410c0f971ccb1fedbaafa93e8ac5661c68948061125a063",
+  "avformat.xcframework/ios-arm64/libavformat.a": "4d8ef78d4435170d3012f63d34fdcfda6a35c0fc1dff58bb400388a39ba661f5",
+  "avutil.xcframework/ios-arm64-simulator/libavutil.a": "5c2220738f47e627a338da7b30578a7892149b425c5ce28bbd9417e0c2948e99",
+  "avutil.xcframework/ios-arm64/libavutil.a": "3b2d63dae145f44abadaed2ac945edd2c50ac06084da8ecb46aacb24bfda99ef"
+}
